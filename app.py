@@ -25,7 +25,7 @@ HTML_TEMPLATE = """
     </style>
 </head>
 <body>
-    <iframe src="https://lovable.com" title="APJ Chat" allowfullscreen></iframe>
+    <iframe src="https://apjchat.lovable.app" title="APJ Chat" allowfullscreen></iframe>
 </body>
 </html>
 """
